@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="QuickWash - convenient, professional car washing and detailing services.">
+  <title>QuickWash | Car Care Made Easy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="topbar">
+    <!-- <div class="container topbar-inner">
+      <span>✦ Professional car care, made convenient</span>
+      <span class="topbar-right">Mon–Sun · 8:00 AM – 8:00 PM</span>
+    </div> -->
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="QuickWash home">
+        <span class="brand-mark">Q<span>W</span></span>
+        <span><span>quick<span class="brand-green">wash</span></span><small>CAR CARE, SIMPLIFIED</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a class="active" href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#booking">Book a wash <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shape shape-one"></div><div class="hero-shape shape-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> THE SMARTER WAY TO WASH</div>
+          <h1>A cleaner car.<br>A <em>brighter</em> day.</h1>
+          <p class="hero-lead">Give your car the care it deserves. Book a professional wash in just a few clicks and get back to what matters.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking">Book your wash <span>→</span></a>
+            <a class="btn btn-quiet" href="#services"><span class="play-icon">↓</span> Explore services</a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11l1.5-4.5Q7 5 8.5 5h7Q17 5 17.5 6.5L19 11M5 11h14q2 0 2 2v4H3v-4q0-2 2-2ZM6 17v2M18 17v2M6.5 14h2M15.5 14h2"/></svg></span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2ZM19 16v5M16.5 18.5h5"/></svg></span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C9 7 6 10.5 6 14a6 6 0 0012 0c0-3.5-3-7-6-11Z"/></svg></span></div>
+            <div><strong>Care in every detail</strong><small>Convenient · Reliable · Refreshing</small></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo">
+            <img src="images/hero.jpg" alt="Car being washed at our center" onerror="this.parentElement.classList.add('no-photo');this.remove()">
+            <div class="photo-overlay"></div>
+          </div>
+            <div class="floating-card rating-card"><span class="rating-star"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2ZM19 16v5M16.5 18.5h5"/></svg></span><div><strong>Fresh finish</strong><small>Every single wash</small></div></div>
+            <div class="floating-card wash-card"><span class="wash-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C9 7 6 10.5 6 14a6 6 0 0012 0c0-3.5-3-7-6-11Z"/></svg></span><div><strong>Shine on.</strong><small>Your car deserves it.</small></div></div>
+          <div class="hero-stamp"><span>DRIVE</span><strong>FRESH</strong><span>FEEL GOOD</span></div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><span>SCROLL TO DISCOVER</span><span class="scroll-line"></span><span>01 / 05</span></div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div><strong>01</strong><span>Easy online booking</span></div>
+        <div><strong>02</strong><span>Careful cleaning</span></div>
+        <div><strong>03</strong><span>Clear packages</span></div>
+        <div><strong>04</strong><span>Customer-first service</span></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-photo"><img src="images/about.jpg" alt="Clean car after service" loading="lazy" onerror="this.parentElement.classList.add('no-photo');this.remove()"></div>
+          <div class="experience-tag"><strong>100%</strong><span>FOCUSED ON<br>CAR CARE</span></div>
+          <div class="dot-pattern"></div>
+        </div>
+        <div class="section-copy">
+          <div class="eyebrow">A LITTLE ABOUT US</div>
+          <h2>More than a wash.<br>It's <em>car happiness.</em></h2>
+          <p>At QuickWash, we believe car care should be simple, convenient and dependable. Our service experience is designed to help you choose the right wash without the confusion.</p>
+          <p>From a quick exterior refresh to a complete clean, find a package that suits your car and your day.</p>
+          <a href="#services" class="text-link">Get to know our services <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">WHAT WE DO</div><h2>Care for every <em>corner.</em></h2></div>
+          <p>Thoughtful cleaning options to keep your vehicle looking and feeling its best.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C9 7 6 10.5 6 14a6 6 0 0012 0c0-3.5-3-7-6-11Z"/></svg></div><span class="service-number">01</span><h3>Exterior Wash</h3><p>A refreshing clean to remove everyday dust, dirt and road grime.</p><a href="#booking" class="card-link">Book this service ↗</a></article>
+          <article class="service-card featured-service"><div class="service-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h5l1 9h5a2 2 0 012 2v3H8L6 6ZM9 18v3M18 18v3"/></svg></div><span class="service-number">02</span><h3>Interior Cleaning</h3><p>Freshen up your cabin with careful cleaning of interior surfaces.</p><a href="#booking" class="card-link">Book this service ↗</a></article>
+          <article class="service-card"><div class="service-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11l1.5-4.5Q7 5 8.5 5h7Q17 5 17.5 6.5L19 11M5 11h14q2 0 2 2v4H3v-4q0-2 2-2ZM6 17v2M18 17v2M6.5 14h2M15.5 14h2"/></svg></div><span class="service-number">03</span><h3>Full Car Wash</h3><p>A complete inside-and-out refresh for a clean, comfortable ride.</p><a href="#booking" class="card-link">Book this service ↗</a></article>
+          <article class="service-card"><div class="service-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2ZM19 16v5M16.5 18.5h5"/></svg></div><span class="service-number">04</span><h3>Premium Detailing</h3><p>Extra attention to the details for a polished, cared-for finish.</p><a href="#booking" class="card-link">Book this service ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section packages-section" id="packages">
+      <div class="container">
+        <div class="section-heading centered">
+          <div class="eyebrow">SIMPLE, CLEAR PRICING</div>
+          <h2>Pick your perfect <em>package.</em></h2>
+          <p>Choose the level of care that fits your vehicle and your routine.</p>
+          <div class="billing-toggle" role="group" aria-label="Vehicle type">
+            <button class="toggle-option selected" data-vehicle="hatchback">Hatchback</button>
+            <button class="toggle-option" data-vehicle="suv">SUV / Sedan</button>
+          </div>
+        </div>
+        <div class="package-grid">
+          <article class="package-card">
+            <div class="package-top"><span class="package-label">THE QUICK REFRESH</span><span class="package-symbol">01</span></div>
+            <h3>Essential</h3><p class="package-desc">A neat exterior refresh for everyday drives.</p>
+            <div class="price"><span>₹</span><strong data-price="essential">299</strong><small> / visit</small></div>
+            <ul><li>Exterior body wash</li><li>Tyre cleaning</li><li>Window cleaning</li><li>Basic drying</li></ul>
+            <button class="btn btn-outline choose-package" data-package="Essential">Choose Essential <span>→</span></button>
+          </article>
+          <article class="package-card popular-package">
+            <div class="popular-ribbon">MOST POPULAR</div>
+            <div class="package-top"><span class="package-label">THE ALL-ROUNDER</span><span class="package-symbol">02</span></div>
+            <h3>Complete</h3><p class="package-desc">A thoughtful clean inside and out.</p>
+            <div class="price"><span>₹</span><strong data-price="complete">599</strong><small> / visit</small></div>
+            <ul><li>Everything in Essential</li><li>Interior vacuuming</li><li>Dashboard wipe-down</li><li>Interior glass cleaning</li></ul>
+            <button class="btn btn-primary choose-package" data-package="Complete">Choose Complete <span>→</span></button>
+          </article>
+          <article class="package-card">
+            <div class="package-top"><span class="package-label">THE EXTRA CARE</span><span class="package-symbol">03</span></div>
+            <h3>Premium</h3><p class="package-desc">Extra attention for a showroom-style feel.</p>
+            <div class="price"><span>₹</span><strong data-price="premium">999</strong><small> / visit</small></div>
+            <ul><li>Everything in Complete</li><li>Deep interior detailing</li><li>Tyre dressing</li><li>Exterior finish treatment</li></ul>
+            <button class="btn btn-outline choose-package" data-package="Premium">Choose Premium <span>→</span></button>
+          </article>
+        </div>
+        <p class="pricing-note">*Sample prices for website demonstration. Replace with approved business pricing before launch.</p>
+      </div>
+    </section>
+
+    <section class="process-section section" id="how-it-works">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow">NO FUSS. JUST SHINE.</div><h2>Three steps to a <em>happy car.</em></h2></div><p>Booking your next car wash should be as easy as taking a drive.</p></div>
+        <div class="steps-grid">
+          <div class="step"><span class="step-count">01</span><div class="step-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v3H8ZM8 5H5v16h14V5h-3M9 12h6M9 16h6"/></svg></div><h3>Choose a service</h3><p>Explore the options and select a package that works for you.</p></div>
+          <div class="step-connector"></div>
+          <div class="step"><span class="step-count">02</span><div class="step-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v15H4ZM4 11h16M8 3v5M16 3v5M9 16l2 2 4-4"/></svg></div><h3>Pick a time</h3><p>Share your details and select your preferred date and time.</p></div>
+          <div class="step-connector"></div>
+          <div class="step"><span class="step-count">03</span><div class="step-icon"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11l1.5-4.5Q7 5 8.5 5h7Q17 5 17.5 6.5L19 11M5 11h14q2 0 2 2v4H3v-4q0-2 2-2ZM6 17v2M18 17v2M6.5 14h2M15.5 14h2"/></svg></div><h3>Enjoy the shine</h3><p>Visit the selected service location and enjoy a fresh, clean car.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section section" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-copy">
+          <div class="eyebrow">LET'S GET YOU BOOKED</div>
+          <h2>Your clean-car moment is <em>one click away.</em></h2>
+          <p>Fill in the details below to preview your booking request.</p>
+          <div class="booking-benefit"><span>✓</span> Choose your preferred package</div>
+          <div class="booking-benefit"><span>✓</span> Select a convenient date and time</div>
+          <div class="booking-benefit"><span>✓</span> Review your request before confirming</div>
+        </div>
+        <form class="booking-form" id="bookingForm">
+          <div class="form-heading"><div><span class="eyebrow">QUICK & EASY</span><h3>Book your wash</h3></div><span class="form-step">01 — 01</span></div>
+          <div class="form-row">
+            <label>Full name<input type="text" id="customerName" placeholder="Enter your name" required></label>
+            <label>Phone number<input type="tel" id="customerPhone" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required></label>
+          </div>
+          <label>Email address <span class="optional">(optional)</span><input type="email" id="customerEmail" placeholder="you@example.com"></label>
+          <label>Choose package
+            <select id="packageSelect" required>
+              <option value="">Select a package</option><option>Essential</option><option>Complete</option><option>Premium</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>Preferred date<input type="date" id="bookingDate" required></label>
+            <label>Preferred time<select id="bookingTime" required><option value="">Choose time</option><option>08:00 AM – 10:00 AM</option><option>10:00 AM – 12:00 PM</option><option>12:00 PM – 02:00 PM</option><option>02:00 PM – 04:00 PM</option><option>04:00 PM – 06:00 PM</option><option>06:00 PM – 08:00 PM</option></select></label>
+          </div>
+          <label>Vehicle details<input type="text" id="vehicleDetails" placeholder="e.g. Hyundai i20, White"></label>
+          <button class="btn btn-primary submit-btn" type="submit">Preview booking request <span>→</span></button>
+          <!-- <p class="form-disclaimer">Demo only · No payment or real booking is processed.</p> -->
+          <div class="form-message" id="formMessage" role="status"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="testimonial-section section">
+      <div class="container testimonial-inner">
+        <div class="eyebrow">THE QUICKWASH PROMISE</div>
+        <div class="quote-mark">“</div>
+        <blockquote>Good car care isn't complicated. It starts with care, attention and a service experience that respects your time.</blockquote>
+        <div class="quote-author"><span class="author-dot">Q</span><span><strong>The QuickWash Team</strong><small>Here to make every drive feel fresh</small></span></div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="container contact-grid">
+        <div><div class="eyebrow">HAVE A QUESTION?</div><h2>We're happy to <em>help.</em></h2><p>Have a question about a service or package? Get in touch with our team.</p></div>
+        <div class="contact-details"><a href="tel:+910000000000"><span>PHONE</span><strong>+91 XXXXX XXXXX</strong></a><a href="mailto:hello@quickwash.example"><span>EMAIL</span><strong>hello@quickwash.example</strong></a><div><span>WORKING HOURS</span><strong>Every day · 8 AM – 8 PM</strong></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-light" href="#home"><span class="brand-mark">Q<span>W</span></span><span><span>quick<span class="brand-green">wash</span></span><small>CAR CARE, SIMPLIFIED</small></span></a><p>A little care goes a long way. Making car care simpler, one wash at a time.</p></div>
+      <div class="footer-column"><h4>Explore</h4><a href="#about">About us</a><a href="#services">Services</a><a href="#packages">Packages</a><a href="#how-it-works">How it works</a></div>
+      <div class="footer-column"><h4>Get in touch</h4><a href="#contact">Contact us</a><a href="#booking">Book a wash</a><a href="mailto:hello@quickwash.example">Email us</a></div>
+      <div class="footer-note"><span>READY WHEN YOU ARE</span><h3>Let's make your<br>car shine.</h3><a href="#booking">Book your wash ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> QuickWash. All rights reserved.</span><span>Designed for better car-care experiences.</span><a href="#home">Back to top ↑</a></div>
+  </footer>
+
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true">
+    <div class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-check">✓</div><div class="eyebrow">REQUEST PREVIEW</div><h2 id="modalTitle">Looking good!</h2>
+      <p>This is a preview of your booking request. No real booking has been placed.</p>
+      <div class="booking-summary" id="bookingSummary"></div>
+      <button class="btn btn-primary modal-done" id="modalDone">Done</button>
+    </div>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
